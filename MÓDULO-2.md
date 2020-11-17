@@ -1,0 +1,1 @@
+1. REQUISITOS [.](Cuando los comensales han terminado, piden al camarero la cuenta, momento en el cual, se cierra definitivamente el pedido de la mesa y se establece el estado de la mesa a “esperando la cuenta”. El camarero solicita al sistema que imprima la cuenta que consistirá en todos los platos y todas las bebidas que se han consumido.)
