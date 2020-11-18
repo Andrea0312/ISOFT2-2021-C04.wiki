@@ -1,11 +1,11 @@
-[1ª Acta - 22 de Octubre](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.wiki/tab::8b263ef3-3059-45e1-bb48-5b607efe78e0?context=%7B%22subEntityId%22%3A%22%7B%5C%22pageId%5C%22%3A3%2C%5C%22sectionId%5C%22%3A4%2C%5C%22origin%5C%22%3A2%7D%22%2C%22channelId%22%3A%2219%3Acf9e428bf87c40bdaa38057c7d10bc5c%40thread.tacv2%22%7D&tenantId=c42cbae6-61f4-498c-9107-6a8cf5f01e56)
+[1ª Acta - 22 de Octubre](https://pruebasaluuclm.sharepoint.com/:b:/r/sites/GrupoISO2C04/Documentos%20compartidos/General/Actas/Acta1.pdf?csf=1&web=1&e=vm5TRe)
 
-[2ª Acta - 26 de Octubre](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.wiki/tab::8b263ef3-3059-45e1-bb48-5b607efe78e0?context=%7B%22subEntityId%22%3A%22%7B%5C%22pageId%5C%22%3A3%2C%5C%22sectionId%5C%22%3A11%2C%5C%22origin%5C%22%3A2%7D%22%2C%22channelId%22%3A%2219%3Acf9e428bf87c40bdaa38057c7d10bc5c%40thread.tacv2%22%7D&tenantId=c42cbae6-61f4-498c-9107-6a8cf5f01e56)
+[2ª Acta - 26 de Octubre](https://pruebasaluuclm.sharepoint.com/:b:/r/sites/GrupoISO2C04/Documentos%20compartidos/General/Actas/Acta2.pdf?csf=1&web=1&e=PxZ2NV)
 
-[3ª Acta - 29 de Octubre](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.wiki/tab::8b263ef3-3059-45e1-bb48-5b607efe78e0?context=%7B%22subEntityId%22%3A%22%7B%5C%22pageId%5C%22%3A3%2C%5C%22sectionId%5C%22%3A12%2C%5C%22origin%5C%22%3A2%7D%22%2C%22channelId%22%3A%2219%3Acf9e428bf87c40bdaa38057c7d10bc5c%40thread.tacv2%22%7D&tenantId=c42cbae6-61f4-498c-9107-6a8cf5f01e56)
+[3ª Acta - 29 de Octubre](https://pruebasaluuclm.sharepoint.com/:b:/r/sites/GrupoISO2C04/Documentos%20compartidos/General/Actas/Acta3.pdf?csf=1&web=1&e=Jgk24c)
 
-[4º Acta - 2 de Noviembre](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.wiki/tab::8b263ef3-3059-45e1-bb48-5b607efe78e0?context=%7B%22subEntityId%22%3A%22%7B%5C%22pageId%5C%22%3A3%2C%5C%22sectionId%5C%22%3A15%2C%5C%22origin%5C%22%3A2%7D%22%2C%22channelId%22%3A%2219%3Acf9e428bf87c40bdaa38057c7d10bc5c%40thread.tacv2%22%7D&tenantId=c42cbae6-61f4-498c-9107-6a8cf5f01e56)
+[4º Acta - 2 de Noviembre](https://pruebasaluuclm.sharepoint.com/:b:/r/sites/GrupoISO2C04/Documentos%20compartidos/General/Actas/Acta4.pdf?csf=1&web=1&e=96PUgR)
 
-[5º Acta - 12 de Noviembre](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.wiki/tab::8b263ef3-3059-45e1-bb48-5b607efe78e0?context=%7B%22subEntityId%22%3A%22%7B%5C%22pageId%5C%22%3A3%2C%5C%22sectionId%5C%22%3A16%2C%5C%22origin%5C%22%3A2%7D%22%2C%22channelId%22%3A%2219%3Acf9e428bf87c40bdaa38057c7d10bc5c%40thread.tacv2%22%7D&tenantId=c42cbae6-61f4-498c-9107-6a8cf5f01e56)
+[5º Acta - 12 de Noviembre](https://pruebasaluuclm.sharepoint.com/:b:/r/sites/GrupoISO2C04/Documentos%20compartidos/General/Actas/Acta5.pdf?csf=1&web=1&e=16fl39)
 
-[6º Acta - 16 de Noviembre](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.wiki/tab::8b263ef3-3059-45e1-bb48-5b607efe78e0?context=%7B%22subEntityId%22%3A%22%7B%5C%22pageId%5C%22%3A3%2C%5C%22sectionId%5C%22%3A17%2C%5C%22origin%5C%22%3A2%7D%22%2C%22channelId%22%3A%2219%3Acf9e428bf87c40bdaa38057c7d10bc5c%40thread.tacv2%22%7D&tenantId=c42cbae6-61f4-498c-9107-6a8cf5f01e56)
+[6º Acta - 16 de Noviembre](https://pruebasaluuclm.sharepoint.com/:b:/r/sites/GrupoISO2C04/Documentos%20compartidos/General/Actas/Acta6.pdf?csf=1&web=1&e=yElOSe)
