@@ -8,3 +8,5 @@ Pero a pesar de todo ello después de varias horas de trabajo, he aprendido a ut
 En cuanto al trabajo con mis compañeros del proyecto , se que ha sido muy difícil de cuadrar los 6 para podemos hacer las reuniones y que al igual que yo han dedicado muchas horas para adquirir el conocimiento necesario para llevar a cabo dicha practica. 
 
 Si tuviera que valorar nuestro practica, considero que nos podríamos un 6 ya que hemos cometido algún que otro fallo importante, como por ejemplo no seguir al 100% la planificación del proyecto, pero estoy satisfecha ya que se que hemos dado lo mejor de cada uno.
+
+`Silvestre Sánchez-Bermejo Sánchez`
