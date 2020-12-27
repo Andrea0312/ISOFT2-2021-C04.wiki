@@ -10,3 +10,8 @@ En cuanto al trabajo con mis compañeros del proyecto , se que ha sido muy difí
 Si tuviera que valorar nuestro practica, considero que nos podríamos un 6 ya que hemos cometido algún que otro fallo importante, como por ejemplo no seguir al 100% la planificación del proyecto, pero estoy satisfecha ya que se que hemos dado lo mejor de cada uno.
 
 `Silvestre Sánchez-Bermejo Sánchez`
+
+En mi opinión, hemos hecho este trabajo de una manera constante y organizada. El problema está en el enfoque erróneo que le dimos desde el principio, esto nos llevo a perder más tiempo del necesario, y tener que rehacer partes que tomábamos como finalizadas.
+
+A pesar de esto, estoy contento con el resultado obtenido, ya que hemos conseguido trabajar en equipo y entender las herramientas necesarias para el desarrollo del trabajo. 
+Pienso que la extensión del proyecto es demasiado amplia, y nos ha llevado más horas de lo que nos pensábamos; esto ha repercutido en mi motivación a lo largo de la práctica.
