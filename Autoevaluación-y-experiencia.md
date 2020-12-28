@@ -15,3 +15,9 @@ En mi opinión, hemos hecho este trabajo de una manera constante y organizada. E
 
 A pesar de esto, estoy contento con el resultado obtenido, ya que hemos conseguido trabajar en equipo y entender las herramientas necesarias para el desarrollo del trabajo. 
 Pienso que la extensión del proyecto es demasiado amplia, y nos ha llevado más horas de lo que nos pensábamos; esto ha repercutido en mi motivación a lo largo de la práctica.
+
+`Pablo Velasco Crespo`
+
+En mi opinión las herramientas utilizadas en el proyecto me parecen útiles, sobre todo GitHub. Considero que he aprendido a usarlas, pero no de la forma en la que me hubiera gustado, ya que este trabajo ha supuesto una presión muy grande debido a que hemos estado muy perdidos durante toda la realización de la práctica. Además, Maven nos ha dado una grandísima cantidad de problemas, que no nos han resuelto ni el profesor ni la documentación. Bajo mi punto de vista la práctica pide un nivel de conocimiento sobre estas herramientas que no poseemos y hemos empleado muchísimo tiempo tratando de comprender cómo funcionan.
+
+A pesar de ser la práctica a la que más horas le he dedicado soy consciente de que hemos hecho cosas mal y por ello no creo que merezcamos una nota muy alta. Pienso que nos merecemos entre un 6 y un 7.
