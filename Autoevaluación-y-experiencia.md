@@ -9,6 +9,14 @@ En cuanto al trabajo con mis compañeros del proyecto , se que ha sido muy difí
 
 Si tuviera que valorar nuestro practica, considero que nos podríamos un 6 ya que hemos cometido algún que otro fallo importante, como por ejemplo no seguir al 100% la planificación del proyecto, pero estoy satisfecha ya que se que hemos dado lo mejor de cada uno.
 
+`José Alberto Seco Sánchez-Camacho - Secretario`
+
+Durante toda esta práctica he tenido una "relación amor-odio". Según iba avanzando me gustaba porque aprendía cosas útiles como el GitHub, Maven, JUnit, etc; pero encontraba muchas trabas, lo que me dificultaba seguir la planificación. El planificar las reuniones, redactar las actas, hacer la BBDD, analizar los casos de usos, implementarlos con interfaz y la conexión a BBDD, hacer las pruebas con el JUnit y comprobar la cobertura con el Jacoco (entre muchas otras cosas) supusieron demasiada carga de trabajo para unos inexpertos en el desarrollo software.
+
+Después de terminar esta práctica obtuve mucha tranquilidad y satisfacción personal; pese a toda la inquietud y estrés de no saber si podríamos llegar a tiempo para la entrega. Además, me he hecho una ligera idea de cómo se puede trabajar en una empresa de desarrollo. 
+
+Hemos setido como si nos tiraran a los leones sin podernos defender; pero hemos conseguido sacar una práctica bastante decente a mi parecer. Estoy satisfecho con lo entregado (aún sabiendo que es mejorable).
+
 `Silvestre Sánchez-Bermejo Sánchez`
 
 En mi opinión, hemos hecho este trabajo de una manera constante y organizada. El problema está en el enfoque erróneo que le dimos desde el principio, esto nos llevo a perder más tiempo del necesario, y tener que rehacer partes que tomábamos como finalizadas.
