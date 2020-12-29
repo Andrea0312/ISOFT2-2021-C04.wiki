@@ -16,7 +16,7 @@ Documento que expresa cómo se han **gestionado las versiones** del proyecto.
 Además también se incluyen el **análisis de requisitos y diseño de cada módulo** del proyecto. Dependiendo del contenido al que se desee acceder se le abrirá un pdf directamente, le llevará al grupo de teams o se le descargará el archivo.
 
 ## Gestión de mantenimiento
-Documento que presenta un **análisis de un futuro mantenimiento** que le daremos al proyecto una vez lanzado
+Documento que presenta un **análisis de un futuro mantenimiento** que le daremos al proyecto una vez lanzado.
 ***
 # Problemas
 Durante el desarrollo del proyecto hemos tenido diferentes problemas y por ello no coinciden los tiempos que habíamos supuesto en un principio en el PUD. Entre esos problemas se encuentra, entre otros, entender y saber utilizar correctamente Maven.
