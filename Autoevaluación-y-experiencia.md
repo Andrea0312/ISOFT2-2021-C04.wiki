@@ -39,6 +39,7 @@ En mi opinión, pienso que hemos sido organizados, pero hemos malgastado muchas 
 Personalmente, teniendo en cuenta el resultado obtenido, considero que merecemos una nota de un 6/7, simplemente por las horas empleadas en el desarrollo de este proyecto, aunque muchas de ellas no se hayan empleado con utilidad como he mencionado anteriormente, por lo que no merecemos una nota más alta que esta.
 
 `Luis Patiño Camacho`
+
 Estas practicas me han resultado muy interesantes de cara a un futuro, ya que es lo más similar a realizar un proyecto que hemos realizado en toda la carrera. No obstante, ha sido muy difícil para nuestro equipo poder sacarlas adelante, aunque hemos hecho infinitas reuniones y hemos tenido que cambiar cosas cientos de veces, la mayor parte de la práctica hemos andado bastante perdidos.
 
 Desde mi punto de vista aunque la práctica en si no tiene una complicación muy elevada, tenemos que obtener muchos conocimientos de las herramientas que hemos ido usando. Y esto me parece demasiada información de golpe, pienso que muchas de estas deberían empezar a darse desde el primer curso e ir avanzando y aprendiendo con ellas poco a poco. Y no tenernos que enfrentarnos con ellas de repente por así decirlo.
