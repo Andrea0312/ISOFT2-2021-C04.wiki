@@ -37,3 +37,16 @@ En cuanto a la elaboración de este proyecto, considero que se trata de un traba
 En mi opinión, pienso que hemos sido organizados, pero hemos malgastado muchas horas, ya que no teníamos una idea clara sobre la práctica y, por tanto, hemos tomado algunas decisiones erróneas, lo cual ha alargado su realización.
 
 Personalmente, teniendo en cuenta el resultado obtenido, considero que merecemos una nota de un 6/7, simplemente por las horas empleadas en el desarrollo de este proyecto, aunque muchas de ellas no se hayan empleado con utilidad como he mencionado anteriormente, por lo que no merecemos una nota más alta que esta.
+
+`Luis Patiño Camacho`
+Estas practicas me han resultado muy interesantes de cara a un futuro, ya que es lo más similar a realizar un proyecto que hemos realizado en toda la carrera. No obstante, ha sido muy difícil para nuestro equipo poder sacarlas adelante, aunque hemos hecho infinitas reuniones y hemos tenido que cambiar cosas cientos de veces, la mayor parte de la práctica hemos andado bastante perdidos.
+
+Desde mi punto de vista aunque la práctica en si no tiene una complicación muy elevada, tenemos que obtener muchos conocimientos de las herramientas que hemos ido usando. Y esto me parece demasiada información de golpe, pienso que muchas de estas deberían empezar a darse desde el primer curso e ir avanzando y aprendiendo con ellas poco a poco. Y no tenernos que enfrentarnos con ellas de repente por así decirlo.
+
+También destacar el trabajo en horas que hemos realizado el equipo, porque aunque no se vea del todo reflejado, ya que todos sabemos que es una practica muy mejorable han sido muchas. En mi caso seguramente la práctica a la que más horas he dedicado en la carrera.
+
+ Dentro de lo que cabe hemos intentado ir sacando las cosas adelante y aunque en algún momento nos hemos centrado en cosas menos importantes, y esto ha sido un grave error. Finalmente hemos conseguido que todos pasáramos por todos los pasos que es lo que se nos podía, y de la mejor forma que nos ha sido posible. Pienso que no merecemos una nota muy elevada, pero que la práctica podría obtener algo similar al 6.
+
+
+
+
