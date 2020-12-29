@@ -29,3 +29,11 @@ Pienso que la extensión del proyecto es demasiado amplia, y nos ha llevado más
 En mi opinión las herramientas utilizadas en el proyecto me parecen útiles, sobre todo GitHub. Considero que he aprendido a usarlas, pero no de la forma en la que me hubiera gustado, ya que este trabajo ha supuesto una presión muy grande debido a que hemos estado muy perdidos durante toda la realización de la práctica. Además, Maven nos ha dado una grandísima cantidad de problemas, que no nos han resuelto ni el profesor ni la documentación. Bajo mi punto de vista la práctica pide un nivel de conocimiento sobre estas herramientas que no poseemos y hemos empleado muchísimo tiempo tratando de comprender cómo funcionan.
 
 A pesar de ser la práctica a la que más horas le he dedicado soy consciente de que hemos hecho cosas mal y por ello no creo que merezcamos una nota muy alta. Pienso que nos merecemos entre un 6 y un 7.
+
+`Miguel Pellicer Domínguez`
+
+En cuanto a la elaboración de este proyecto, considero que se trata de un trabajo de gran utilidad, debido al aprendizaje del uso de las herramientas como Github, Maven...Pero en el uso de las mismas, siendo completamente nuevas para nosotros como equipo, hemos encontrado varias dificultades, especialmente a la hora de realizar tareas aparentemente fáciles, ya que, carecíamos de conocimientos básicos.
+
+En mi opinión, pienso que hemos sido organizados, pero hemos malgastado muchas horas, ya que no teníamos una idea clara sobre la práctica y, por tanto, hemos tomado algunas decisiones erróneas, lo cual ha alargado su realización.
+
+Personalmente, teniendo en cuenta el resultado obtenido, considero que merecemos una nota de un 6/7, simplemente por las horas empleadas en el desarrollo de este proyecto, aunque muchas de ellas no se hayan empleado con utilidad como he mencionado anteriormente, por lo que no merecemos una nota más alta que esta.
