@@ -4,6 +4,9 @@ En esta Wiki hemos incluido la evolución que ha ido llevando nuestro proyecto, 
 ## Actas
 Son las actas realizadas en cada reunión que hemos hecho, han sido redactadas por el secretario Jose Alberto Seco Sánchez-Bermejo. En ellas se puede encontrar **información relevante sobre las reuniones que han sido llevadas a cabo durante el desarrollo de la aplicación**, como los asistentes, asuntos pendientes, próxima reunión...
 
+## Autoevaluación y experiencia
+En este apartado de la wiki se pueden encontrar las **opiniones y críticas** de los componentes de este grupo sobre la práctica.
+
 ##  Gestión de calidad
 Documento que presenta un **análisis sobre los aspectos de calidad** de la aplicación desarrollada.
 
@@ -15,8 +18,6 @@ Además también se incluyen el **análisis de requisitos y diseño de cada mód
 ## Gestión de mantenimiento
 Documento que presenta un **análisis de un futuro mantenimiento** que le daremos al proyecto una vez lanzado.
 
-## Autoevaluación y experiencia
-En este apartado de la wiki se pueden encontrar las **opiniones y críticas** de los componentes de este grupo sobre la práctica.
 ***
 # Problemas
 Durante el desarrollo del proyecto hemos tenido diferentes problemas y por ello no coinciden los tiempos que habíamos supuesto en un principio en el PUD. Entre esos problemas se encuentra, entre otros, entender y saber utilizar correctamente Maven.
