@@ -3,7 +3,7 @@ En esta Wiki hemos incluido la evolución que ha ido llevando nuestro proyecto, 
 
 ## Proceso Unificado de Desarrollo
 
-[Proceso Unificado de Desarrollo](https://teams.microsoft.com/l/file/A89DD074-C184-40B1-B21D-031E65FB5CCD?tenantId=c42cbae6-61f4-498c-9107-6a8cf5f01e56&fileType=pdf&objectUrl=https%3A%2F%2Fpruebasaluuclm.sharepoint.com%2Fsites%2FGrupoISO2C04%2FDocumentos%20compartidos%2FGeneral%2FPUD%20version%200.1.0.pdf&baseUrl=https%3A%2F%2Fpruebasaluuclm.sharepoint.com%2Fsites%2FGrupoISO2C04&serviceName=teams&threadId=19:cf9e428bf87c40bdaa38057c7d10bc5c@thread.tacv2&groupId=ed4bb7ce-bbca-498a-a539-92da9efd2329)
+[Proceso Unificado de Desarrollo](https://pruebasaluuclm.sharepoint.com/sites/GrupoISO2C04/Documentos%20compartidos/General/PUD%20version%200.1.0.pdf)
 
 ## Actas
 Son las actas realizadas en cada reunión que hemos hecho, han sido redactadas por el secretario Jose Alberto Seco Sánchez-Bermejo. En ellas se puede encontrar **información relevante sobre las reuniones que han sido llevadas a cabo durante el desarrollo de la aplicación**, como los asistentes, asuntos pendientes, próxima reunión...
